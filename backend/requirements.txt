@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+google-generativeai
+pypdf
+docx2txt
+python-pptx
+numpy
+faiss-cpu
+python-dotenv
+pytesseract
+pillow
